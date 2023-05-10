@@ -1,0 +1,4 @@
+### Antecedentes historicos
+La ecología verde, por tanto, se centra en el cuidado de esos ecosistemas para que puedan durar muchos años en las mejores condiciones posibles. Esta disciplina tiene diferentes niveles de estudio. Estos son: Organismos: La ecología estudia cómo los individuos se ven afectados por el medio físico y biótico.
+
+Las emociones son reacciones psicofisiológicas que representan modos de adaptación a ciertos estímulos del individuo cuando percibe un objeto, una persona, un lugar, un suceso o un recuerdo importante. Es aquello que sentimos, cuando percibimos algo o a alguien. Son universales y comunes a todas las culturas.
