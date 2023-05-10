@@ -2,4 +2,4 @@
 Intensivar lo importante que es la naturaleza, su cuidado, a la misma vez trabajar con las emociones, hacer actividades para ayudar a la naturaleza y las emociones, salud tanto natural como mental.
 
 ### Objetivo especifico:
-Informar nuestro medio ambiente y a la misma vez las emociones de las personas principalmente a los niños, por medio de Posters,campañas,manualidades con el reciclaje,Sociaizar en la institucion sobre el tema que apoyen a las dos cosas.
+Informar nuestro medio ambiente y a la misma vez las emociones de las personas principalmente a los niños, por medio de Posters,campañas,manualidades con el reciclaje,Sociaización en la institucion sobre el tema que apoyen a las dos cosas.
