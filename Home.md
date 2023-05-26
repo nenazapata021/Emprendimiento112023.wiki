@@ -1,5 +1,5 @@
 ### Bienvenido a nuestro EVYE proyecto
-Por:
+Realizado por:
 * Edna Castañeda Zapata: Coordinadora, programadora
 * Yurley Salas Durango: Diseñadora
 
