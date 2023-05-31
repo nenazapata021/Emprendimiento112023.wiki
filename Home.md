@@ -1,7 +1,7 @@
 ### Bienvenido a nuestro EVYE proyecto
 Realizado por:
-* Edna Castañeda Zapata: Coordinadora, programadora
-* Yurley Salas Durango: Diseñadora
+* Edna Castañeda Zapata: Coordinadora, programadora M.T
+* Yurley Salas Durango: Diseñadora A.C
 
 ![https://github.com/nenazapata021/Emprendimiento112023/blob/main/EVYE.jpg](https://github.com/nenazapata021/Emprendimiento112023/blob/main/EVYE.jpg)
 
