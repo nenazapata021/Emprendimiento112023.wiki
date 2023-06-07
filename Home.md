@@ -1,6 +1,5 @@
-
-Colegio: Fe y Alegria Aures.
 ### Bienvenido a nuestro EVYE proyecto
+Colegio: Fe y Alegria Aures.
 Realizado por:
 * Edna Castañeda Zapata: Coordinadora, programadora M.T
 * Yurley Salas Durango: Diseñadora A.C
