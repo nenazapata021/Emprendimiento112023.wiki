@@ -1,2 +1,2 @@
-### Los casos de uso pueden ser mejor la naturaleza.
+### Los casos de uso pueden ser mejorar la naturaleza.
 ![https://github.com/nenazapata021/Emprendimiento112023/blob/main/casos_deuso.png](https://github.com/nenazapata021/Emprendimiento112023/blob/main/casos_deuso.png)
