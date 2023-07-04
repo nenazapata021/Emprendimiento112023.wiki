@@ -7,7 +7,7 @@ Las emociones son reacciones psicofisiológicas que representan modos de adaptac
 El reciclaje no nació ayer, pero todo indica que es hoy cuando se muestra más útil y necesario que en cualquier otro momento de la historia.
 Antes de que se convirtiera en tendencia -¡Y vaya qué positiva tendencia!-, el reciclaje ya existía. Claro, en realidad se trata primero de reutilización, y reciclaje solo en el caso de que esas piezas hayan requerido arreglos.
 
-En una mirada global, es imposible hablar de reciclaje sin hacer una mención al primer basurero municipal de la historia en Occidente, el cual se debe a los griegos, que no solo inventaron el yogurt (broma, este alimento apareció primero en Mesopotamia), sino que también dictaron leyes locales, por allá por el 500 AC, para eliminar los desechos a al menos una milla (1.6 Km.) fuera de las murallas de la ciudad.
+En una mirada global, es imposible hablar de reciclaje sin hacer una mención al primer basurero municipal de la historia en Occidente, el cual se debe a los griegos, que no solo inventaron el yogurt (broma, este alimento apareció primero en Mesopotamia), sino que también dictaron leyes locales, por allá por el 500 AC, para eliminar los desechos al menos una milla (1.6 Km.) fuera de las murallas de la ciudad.
 
 Se cree que el reciclaje, así como lo pensamos actualmente, tuvo su origen en Japón, donde alrededor del año 1031 comenzó la primera reutilización de papel desechado de la que se tenga registro. No obstante, como lo apunta Dard Hunter en Papermaking: The History and Technique of an Ancient Craft (1957), parece indudable que los chinos ya utilizaban previamente la recuperación de papel.
 
