@@ -1,2 +1,0 @@
-Nuestro logo está inspirado en la ecología verde, las hojas que están al lado significa la naturaleza, todo su ecosistema, los cuatro puntos que están abajo significa las cuatro emociones principales que son: alegría, tristeza, enojo y miedo, su fondo es Verde porque la naturaleza es nuestra
-prioridad.
