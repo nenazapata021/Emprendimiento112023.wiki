@@ -1,0 +1,1 @@
+Nosotras lo vemos como que los alumnos tomen mas amor hacia la naturaleza y para cuidar y que se interecen mas en sus emociones, que tengan atención de ellas.
