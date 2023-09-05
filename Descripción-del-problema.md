@@ -1,2 +1,2 @@
 ### Antecedentes historicos.
-## Las frutas provienen de diferentes tipos de plantas. Algunas frutas, como el plátano, la cereza y la manzana crecen en árboles. Otras frutas, como la fresa, la uva y la sandía crecen en vides. Frutas como el arándano y la frambuesa crecen en arbustos.
+Las frutas provienen de diferentes tipos de plantas. Algunas frutas, como el plátano, la cereza y la manzana crecen en árboles. Otras frutas, como la fresa, la uva y la sandía crecen en vides. Frutas como el arándano y la frambuesa crecen en arbustos.
