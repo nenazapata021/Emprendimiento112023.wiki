@@ -1,6 +1,4 @@
-# Nuestro proyecto es para ayudar las zonas verdes de nuestra institución educativa nuestras ideas son:
+Las frutas fantásticas son aquellas que se destacan por su sabor delicioso, textura jugosa y por ser visualmente atractivas. Estas frutas suelen ser frescas, nutritivas y llenas de vitaminas y minerales que benefician nuestra salud.
 
-* Crear una canasta hecha de botellas recicladas, esto se usaría para arrojar las botellas plásticas que se desocupen en las meriendas ETC.
-* Con las botellas que se recojan, se van a vender a algún establecimiento de reciclaje y con el dinero que se recolecte se pueden hacer actividades lúdicas para ayudar a subir el animo a los estudiantes que estén tristes y deprimidos.
-* Realizar actividades competitivas, carteles sobre el estado emocional, etc.
+
 
