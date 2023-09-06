@@ -1,8 +1,6 @@
 ### Objetivo general:
-Intensivar lo importante que es la naturaleza, su cuidado, a la misma vez trabajar con las emociones, hacer actividades para ayudar a la naturaleza y las emociones, salud tanto natural como mental.
-
+Crear un nuevo producto que le guste a los clientes, cumplir sus expectativas ofrecer diversidad de sabores y a la misma vez generar un nuevo gusto y deseo.
 ### Objetivos especificos:
-1. Investigar de la ecologia verde y su implificaión de las emociones en los niños y niñas de la Institución Eduactiva Fe y Alegria Aures.
-1. Diseñar un aplicativo web que permita educar a los niños y que escriban sus emociones anónimo.
-1. Implementar a que cuiden la naturaleza.
-Informar nuestro medio ambiente y a la misma vez las emociones de las personas principalmente a los niños, por medio de Posters, campañas, manualidades con el reciclaje, Sociaización en la institución sobre el tema que apoyen a las dos cosas.
+1. Intensiva y llenar las expectativas de los clientes.
+1. Diseñar y crear diversidad de gusto y sabores.
+1. Implementar y crear un nuevo antojito.
