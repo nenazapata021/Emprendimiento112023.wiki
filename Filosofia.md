@@ -1,0 +1,1 @@
+# Ofrecer productos de calidad y respetar y atender al cliente de manera amable, cumplir con su petición del pedido a su gusto y deseo, ofrecer variedad del menú. 
