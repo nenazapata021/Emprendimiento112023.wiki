@@ -4,5 +4,5 @@ Colegio: Fe y Alegria Aures.
 * Edna Castañeda Zapata: Coordinadora, programadora M.T
 * Yurley Salas Durango: Diseñadora A.C
 
-![Pinchos](https://github.com/nenazapata021/Emprendimiento112023/blob/main/pinchos.jpeg)
+![Logo](https://github.com/nenazapata021/Emprendimiento112023/blob/main/logo.jpg)
 
