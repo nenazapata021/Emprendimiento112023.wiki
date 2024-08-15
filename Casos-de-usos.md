@@ -1,2 +1,2 @@
 ### Los casos de uso pueden ser amar mas las frutas.
-![https://github.com/nenazapata021/Emprendimiento112023/blob/main/mu%C3%B1equitos%20F.png](https://github.com/nenazapata021/Emprendimiento112023/blob/main/mu%C3%B1equitos%20F.png)
+[https://github.com/nenazapata021/Emprendimiento112023/blob/main/Casos%20de%20uso.png](https://github.com/nenazapata021/Emprendimiento112023/blob/main/Casos%20de%20uso.png)
