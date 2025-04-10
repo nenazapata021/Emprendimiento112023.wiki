@@ -1,4 +1,4 @@
-# En el mundo mágico de Fruty Fantasty, las frutas han sido siempre la fuente de poder y energía para sus habitantes. Sin embargo, en los últimos tiempos, se ha notado una dramática disminución en la producción de frutas mágicas en los bosques y jardines de Fruty Fantasty.
+# En Medellín, a pesar de la abundancia de frutas frescas y su relevancia para una alimentación saludable, el consumo regular de estas sigue siendo bajo. Factores como la falta de conocimiento sobre sus beneficios, la dificultad para acceder a ellas de manera práctica y la monotonía en su preparación contribuyen a este fenómeno. Según un estudio realizado por la *Universidad de Antioquia* (2019), el 40% de la población en la ciudad no consume frutas y verduras de manera adecuada, lo que incide en problemas de salud como deficiencias nutricionales, obesidad y enfermedades crónicas, tales como diabetes tipo 2 y enfermedades cardiovasculares, relacionadas con una dieta pobre en vitaminas y fibra.
 
 # Consumir frutas para el bien al cuerpo humano.
 
