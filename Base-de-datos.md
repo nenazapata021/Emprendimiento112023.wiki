@@ -1,4 +1,4 @@
-### **Modelo relacion**
+### **Modelo relacional**
 
 ![DIAGRAMA](https://github.com/nenazapata021/Emprendimiento112023/blob/main/modelo%20relacional.jpg)
 
