@@ -1,4 +1,4 @@
 ### Misión:
-Crear nuevos sabores y experiencias únicas y auténticas, plasmar combinaciones los gustos de los clientes.
+Ofrecer experiencias deliciosas y saludables a través de productos frutales innovadores, naturales y de alta calidad, fomentando un estilo de vida equilibrado y consciente. Nos comprometemos a utilizar ingredientes frescos, procesos sostenibles y un servicio excepcional para satisfacer los gustos y necesidades de nuestros clientes, promoviendo el bienestar y la alegría en cada bocado.
 ### Visión:
-Innovar experiencias y nuevas ideas que beneficien y que hagan satisfacer los gustos y deseos de los clientes y que los sabores sean conocidos y diversos para diferentes gustos.
+Ser la marca líder en alimentación frutal creativa y saludable, reconocida por nuestra pasión por la innovación, la frescura y el impacto positivo en la comunidad. Aspiramos a expandirnos como referente de sabor y calidad, inspirando hábitos alimenticios más sanos y sostenibles, mientras mantenemos nuestro compromiso con el medio ambiente y la satisfacción de nuestros clientes.
